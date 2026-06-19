@@ -1,0 +1,37 @@
+{
+  "items": [
+    {
+      "name": "importer",
+      "description": "Spreadsheet import workflow (CSV, XLS, XLSX)",
+      "dependencies": [
+        "papaparse",
+        "xlsx",
+        "zod"
+      ],
+      "devDependencies": [
+        "@types/papaparse"
+      ],
+      "shadcnComponents": [
+        "button",
+        "dialog",
+        "table",
+        "scroll-area",
+        "select",
+        "checkbox"
+      ],
+      "files": [
+        "components/importer.svelte",
+        "components/dropzone.svelte",
+        "components/preview-table.svelte",
+        "components/validation-panel.svelte",
+        "lib/parsers/csv.ts",
+        "lib/parsers/xlsx.ts",
+        "lib/types.ts",
+        "lib/normalize.ts",
+        "lib/auto-map.ts",
+        "lib/validators.ts",
+        "lib/index.ts"
+      ]
+    }
+  ]
+}

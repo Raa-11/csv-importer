@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.paradedb.com)",
+      "WebFetch(domain:motion.dev)",
+      "Bash(pnpm add *)",
+      "Bash(pnpm dlx *)",
+      "Bash(timeout 15 pnpm dev)",
+      "Bash(timeout 12 pnpm dev)",
+      "Bash(pnpm install *)"
+    ]
+  }
+}
