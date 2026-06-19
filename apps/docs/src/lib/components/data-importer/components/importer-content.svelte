@@ -1,3 +1,19 @@
+<script module lang="ts">
+  export type Step = "upload" | "sheet" | "map";
+
+  export const stepTitle: Record<Step, string> = {
+    upload: "Import file",
+    sheet: "Select sheet",
+    map: "Map columns",
+  };
+
+  export const stepDescription: Record<Step, string> = {
+    upload: "Upload a CSV or Excel file to get started.",
+    sheet: "Your file has multiple sheets. Select one to import.",
+    map: "Map the columns from your file to the target fields.",
+  };
+</script>
+
 <script lang="ts">
   import { Button } from "$lib/components/ui/button/index.js";
   import { Sheet, Download, TriangleAlert } from "@lucide/svelte";
@@ -10,8 +26,6 @@
   import { downloadTemplate } from "../lib/template.js";
   import Dropzone from "./dropzone.svelte";
   import PreviewTable from "./preview-table.svelte";
-
-  export type Step = "upload" | "sheet" | "map";
 
   interface Props {
     targetFields: TargetField[];
@@ -116,18 +130,6 @@
     error = null;
     step = "upload";
   }
-
-  export const stepTitle: Record<Step, string> = {
-    upload: "Import file",
-    sheet: "Select sheet",
-    map: "Map columns",
-  };
-
-  export const stepDescription: Record<Step, string> = {
-    upload: "Upload a CSV or Excel file to get started.",
-    sheet: "Your file has multiple sheets. Select one to import.",
-    map: "Map the columns from your file to the target fields.",
-  };
 </script>
 
 <div class="flex flex-col gap-4">
